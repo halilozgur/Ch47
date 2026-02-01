@@ -1,0 +1,23 @@
+
+
+
+SARI                        SİYAH
+o---< video in              o---< hall sensor          MEGA tx o--o tx OSD
+o---+ 12volt                o---+ 5volt                MEGA rx o--o rx OSD 
+o---- ground                o---- ground 
+
+o---> video out             o---> throtle servo                o---< NC         
+o---+ 5volt                 o---+ 5volt                      M o---< D22 in  R
+o---- ground                o---- ground                     E o---< D21 in  A
+                                                             G o---< D20 in  D
+o---< gy701 sens            o---> kill servo                 A o---< D19 in  I
+o---+ 5volt                 o---+ 5volt                        o---< D18 in  O 
+o---- ground                o---- ground 
+
+o---< SBus true             o---> A
+o---- ground                o---> E   FRONT SERVOS
+o---< SBus invers           o---> P
+
+o---< ?                     o---> A
+o---+ 5volt                 o---> E   REAR SERVOS 
+o---- ground                o---> P
